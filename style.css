@@ -1,0 +1,104 @@
+ .container {
+            margin: auto;
+            padding: 40px;
+
+            max-width: 280px;
+            display: flex;
+            align-items: center;
+            justify-content: start;
+            flex-direction: column;
+            height: 45vh;
+            border-radius: 13px;
+            box-shadow: 0px 0px 20px gray;
+            position: relative;
+
+        }
+
+        h1 {
+            font-family: sans-serif;
+            text-align: center;
+            text-transform: uppercase;
+            font-size: 2.1rem;
+        }
+
+        .collector {
+            width: 100%;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: start;
+            height: 180px;
+            /* border:1px solid black ; */
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        .collector ul {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            /* background-color: green; */
+
+
+
+        }
+
+        .collector ul li {
+            list-style-type: none;
+            margin: 5px;
+            width: 100%;
+            /* background-color: red; */
+            font-size: 1.1rem;
+            display: flex;
+            font-family: sans-serif;
+            justify-content: space-around;
+
+
+
+
+        }
+
+        .box {
+            display: flex;
+
+        }
+
+        small {
+            color: red;
+            position: absolute;
+            left: 51px;
+            top: 165px;
+            display: none;
+
+        }
+
+        input {
+            padding: 10px;
+            border: none;
+            border-radius: 12px 0px 0px 12px;
+            outline: 1px solid black;
+
+
+        }
+
+        .AddTask {
+            color: white;
+            border-radius: 0px 12px 12px 0px;
+            background-color: black;
+            border: none;
+            margin: 0px 5px;
+            outline: 1px solid black;
+            cursor: pointer;
+
+
+
+
+        }
+        .delete{
+   background-color: transparent;
+            border: none;
+            text-decoration: underline; 
+            cursor: pointer;
+            color: orange;
+        }
